@@ -1,0 +1,117 @@
+# ==============================================================================
+#                 NexoCustomPlantX - Custom Interactive GUIs
+# ==============================================================================
+
+hub-gui:
+  title: "&8» &2Botanical Sanctuary Hub"
+  size: 36
+  glass-fill: true
+  fill-material: "GRAY_STAINED_GLASS_PANE"
+  items:
+    worlds:
+      slot: 11
+      material: "GRASS_BLOCK"
+      name: "&a&lBotanical Realms &7(5 Custom Worlds)"
+      lore:
+        - "&7Explore the 5 distinct natural worlds"
+        - "&7filled with vanilla trees, flora, and"
+        - "&7exclusive native custom crops."
+        - ""
+        - "&e► Click to Open Realms Menu"
+    guide:
+      slot: 13
+      material: "ENCHANTED_BOOK"
+      name: "&b&lBotanist Encyclopedia &7(Interactive Guide)"
+      lore:
+        - "&7Discover seed discovery locations, crop growth,"
+        - "&7cooking recipes, and 5-minute buff details."
+        - ""
+        - "&e► Click to Browse Interactive Guide"
+    gem-fusion:
+      slot: 15
+      material: "EMERALD"
+      name: "&d&lGem Fusion Altar"
+      lore:
+        - "&7Combine harvested botanical crops with gems"
+        - "&7to synthesize powerful permanent artifacts."
+        - ""
+        - "&e► Click to Open Fusion Altar"
+
+worlds-gui:
+  title: "&8» &2Select Botanical Realm"
+  size: 45
+  glass-fill: true
+  fill-material: "BLACK_STAINED_GLASS_PANE"
+  worlds:
+    plantx_plains:
+      slot: 11
+      material: "WHEAT"
+      name: "&6&lGolden Plains Realm"
+      lore:
+        - "&7Endless lush meadows with oak and birch trees."
+        - ""
+        - "&fNative Crop: &6Golden Wheat"
+        - "&fSeed Source: &ePlains Grass"
+        - "&fCooked Dish: &6Golden Bread &7(Haste II - 5m)"
+        - ""
+        - "&a► Left-Click to Teleport"
+    plantx_desert:
+      slot: 13
+      material: "SWEET_BERRIES"
+      name: "&e&lSun Oasis Desert"
+      lore:
+        - "&7Arid sand dunes surrounded by oasis palm flora."
+        - ""
+        - "&fNative Crop: &eSunberry"
+        - "&fSeed Source: &eDesert Dead Bushes"
+        - "&fCooked Dish: &eSunberry Pie &7(Regen II - 5m)"
+        - ""
+        - "&a► Left-Click to Teleport"
+    plantx_lush:
+      slot: 15
+      material: "MELON_SLICE"
+      name: "&a&lVerdant Glow Caverns"
+      lore:
+        - "&7Vibrant underground biome with moss & azalea."
+        - ""
+        - "&fNative Crop: &aGlowmelon"
+        - "&fSeed Source: &aLush Cave Flora"
+        - "&fCooked Dish: &aGlowmelon Slice &7(Night Vision - 5m)"
+        - ""
+        - "&a► Left-Click to Teleport"
+    plantx_tundra:
+      slot: 29
+      material: "SNOWBALL"
+      name: "&b&lGlacial Frost Tundra"
+      lore:
+        - "&7Crisp snowy taiga with towering pines and ice."
+        - ""
+        - "&fNative Crop: &bFrostmint"
+        - "&fSeed Source: &bTundra Snow / Ferns"
+        - "&fCooked Dish: &bFrostmint Tea &7(Speed II - 5m)"
+        - ""
+        - "&a► Left-Click to Teleport"
+    plantx_ember:
+      slot: 33
+      material: "BLAZE_POWDER"
+      name: "&c&lEmber Caldera &amp; Spire"
+      lore:
+        - "&7Scorched magma crags with intense geothermal heat."
+        - ""
+        - "&fNative Crops: &cEmber Pepper &7&amp; &dCrystal Corn"
+        - "&fSeed Sources: &cHot Monsters &7&amp; &dNether Mob Drop"
+        - "&fCooked Dishes: &cEmber Stew &7/ &dCrystal Popcorn"
+        - ""
+        - "&a► Left-Click to Teleport"
+
+guide-gui:
+  title: "&8» &3Botanist Encyclopedia"
+  size: 54
+  glass-fill: true
+  fill-material: "GRAY_STAINED_GLASS_PANE"
+
+gem-fusion-gui:
+  title: "&8» &5Botanical Gem Fusion Altar"
+  size: 45
+  glass-fill: true
+  fill-material: "PURPLE_STAINED_GLASS_PANE"

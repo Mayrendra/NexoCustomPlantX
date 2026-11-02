@@ -1,0 +1,90 @@
+# ==============================================================================
+#                 NexoCustomPlantX - 5 Themed Botanical Worlds
+# ==============================================================================
+
+worlds:
+  plantx_plains:
+    display-name: "Golden Plains"
+    environment: "NORMAL"
+    biome: "PLAINS"
+    generator: "DEFAULT"
+    has-vanilla-trees: true
+    tree-types: ["OAK", "BIRCH", "BIG_OAK"]
+    tree-density-per-chunk: 3
+    wild-crop: "golden_wheat"
+    crop-density: 4
+    spawn-location:
+      x: 0.5
+      y: 72.0
+      z: 0.5
+      yaw: 0.0
+      pitch: 0.0
+
+  plantx_desert:
+    display-name: "Sun Oasis"
+    environment: "NORMAL"
+    biome: "DESERT"
+    generator: "DEFAULT"
+    has-vanilla-trees: true
+    tree-types: ["JUNGLE_BUSH", "PALM_SIMULATED"]
+    tree-density-per-chunk: 1
+    wild-crop: "sunberry"
+    crop-density: 3
+    spawn-location:
+      x: 0.5
+      y: 68.0
+      z: 0.5
+      yaw: 0.0
+      pitch: 0.0
+
+  plantx_lush:
+    display-name: "Glow Caverns"
+    environment: "NORMAL"
+    biome: "LUSH_CAVES"
+    generator: "DEFAULT"
+    has-vanilla-trees: true
+    tree-types: ["AZALEA", "MOSS_TREE"]
+    tree-density-per-chunk: 4
+    wild-crop: "glowmelon"
+    crop-density: 5
+    spawn-location:
+      x: 0.5
+      y: -10.0
+      z: 0.5
+      yaw: 0.0
+      pitch: 0.0
+
+  plantx_tundra:
+    display-name: "Frost Tundra"
+    environment: "NORMAL"
+    biome: "SNOWY_PLAINS"
+    generator: "DEFAULT"
+    has-vanilla-trees: true
+    tree-types: ["PINE", "SPRUCE", "MEGA_PINE"]
+    tree-density-per-chunk: 3
+    wild-crop: "frostmint"
+    crop-density: 4
+    spawn-location:
+      x: 0.5
+      y: 75.0
+      z: 0.5
+      yaw: 0.0
+      pitch: 0.0
+
+  plantx_ember:
+    display-name: "Ember Caldera"
+    environment: "NETHER"
+    biome: "BASALT_DELTAS"
+    generator: "DEFAULT"
+    has-vanilla-trees: true
+    tree-types: ["CRIMSON_FUNGUS", "WARPED_FUNGUS"]
+    tree-density-per-chunk: 2
+    wild-crop: "ember_pepper"
+    secondary-wild-crop: "crystal_corn"
+    crop-density: 3
+    spawn-location:
+      x: 0.5
+      y: 65.0
+      z: 0.5
+      yaw: 0.0
+      pitch: 0.0

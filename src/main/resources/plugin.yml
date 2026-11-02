@@ -1,0 +1,35 @@
+name: NexoCustomPlantX
+version: '1.0.0'
+main: com.rendra.nexocustomplantx.NexoCustomPlantX
+api-version: '1.21'
+author: Rendra
+description: High-performance Nexo 1.29.1 Custom Crops, 5 Themed Worlds, Buff Mechanics & Gem Fusion Engine
+website: https://github.com/Rendra/NexoCustomPlantX
+softdepend:
+  - WorldGuard
+  - Nexo
+  - Vault
+
+commands:
+  botany:
+    description: Access the player botany hub, custom worlds, guides, and gem fusion.
+    aliases: [plants, crops, farm]
+    permission: nexocustomplantx.use
+    usage: /<command> [menu|worlds|guide|gemfuse|buff]
+
+  ncpadmin:
+    description: Administrative and setup controls for NexoCustomPlantX.
+    aliases: [plantsadmin, botanyadmin]
+    permission: nexocustomplantx.admin
+    usage: /<command> <reload|give|world|buff|version>
+
+permissions:
+  nexocustomplantx.use:
+    description: Allows players to use the botany commands and access GUIs.
+    default: true
+  nexocustomplantx.worlds.teleport:
+    description: Allows players to teleport to the 5 botanical custom worlds.
+    default: true
+  nexocustomplantx.admin:
+    description: Grants full administrative access to NexoCustomPlantX commands.
+    default: op

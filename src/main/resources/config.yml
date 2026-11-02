@@ -1,0 +1,158 @@
+# ==============================================================================
+#                      NexoCustomPlantX - Core Configuration
+#                         Author: Rendra | Version: 1.0.0
+# ==============================================================================
+
+settings:
+  # Enable startup console ANSI/Hex banner
+  startup-banner: true
+  # Check and hook into Nexo 1.29.1+ if available (falls back to native CustomModelData if absent)
+  enable-nexo-hook: true
+  # Check WorldGuard region flags before harvesting crops
+  enable-worldguard-hook: true
+  # Hook into Vault for Crystal Popcorn coin drop multipliers
+  enable-vault-hook: true
+  # Performance: tick interval in seconds for background buff expiry scan (optimized zero-lag)
+  buff-check-interval-seconds: 1
+
+# ==============================================================================
+#                             Food Buff System
+#  Rule 1: Only 1 food buff can be active at a time (eating another replaces it).
+#  Rule 2: Active food buffs are canceled immediately upon entering PvP or duels.
+# ==============================================================================
+food-buffs:
+  default-duration-seconds: 300 # 5 minutes as specified
+  cancel-on-pvp: true
+  cancel-on-duel: true
+  cancel-on-death: true
+  effects:
+    golden_bread:
+      display-name: "&6Golden Bread"
+      description: "Accelerated mining speed (Haste II)."
+      potion-effect: "HASTE"
+      amplifier: 1 # Level 2
+      duration-seconds: 300
+    sunberry_pie:
+      display-name: "&eSunberry Pie"
+      description: "Restorative vitality (Regeneration II & Absorption)."
+      potion-effect: "REGENERATION"
+      amplifier: 1 # Level 2
+      duration-seconds: 300
+      bonus-absorption-hearts: 4
+    glowmelon_slice:
+      display-name: "&aGlowmelon Slice"
+      description: "Luminous clarity in complete darkness (Night Vision)."
+      potion-effect: "NIGHT_VISION"
+      amplifier: 0 # Level 1
+      duration-seconds: 300
+    ember_stew:
+      display-name: "&cEmber Stew"
+      description: "Volcanic heat shield (Fire Resistance)."
+      potion-effect: "FIRE_RESISTANCE"
+      amplifier: 0 # Level 1
+      duration-seconds: 300
+    frostmint_tea:
+      display-name: "&bFrostmint Tea"
+      description: "Glacial agility and swift stride (Speed II)."
+      potion-effect: "SPEED"
+      amplifier: 1 # Level 2
+      duration-seconds: 300
+    crystal_popcorn:
+      display-name: "&dCrystal Popcorn"
+      description: "Nether greed: Boosts monster coin rewards and rare drops."
+      duration-seconds: 300
+      vault-money-multiplier: 1.5 # +50% extra coins on monster kill
+      extra-mob-drop-chance: 0.25 # 25% chance for bonus mob loot
+
+# ==============================================================================
+#                           Natural Seed Gathering
+#  Based on original botanical discovery sources:
+#    - Golden Wheat: Plains grass
+#    - Sunberry: Desert bushes
+#    - Glowmelon: Lush cave flora
+#    - Ember Pepper: Hot biome monsters
+#    - Frostmint: Tundra flora/snow
+#    - Crystal Corn: Rare Nether monsters
+# ==============================================================================
+seed-drops:
+  golden_wheat:
+    chance-percent: 8.0
+    biomes: ["PLAINS", "SUNFLOWER_PLAINS", "MEADOW"]
+    source-blocks: ["SHORT_GRASS", "TALL_GRASS"]
+  sunberry:
+    chance-percent: 12.0
+    biomes: ["DESERT", "BADLANDS", "ERODED_BADLANDS"]
+    source-blocks: ["DEAD_BUSH"]
+  glowmelon:
+    chance-percent: 10.0
+    biomes: ["LUSH_CAVES"]
+    source-blocks: ["MOSS_BLOCK", "MOSS_CARPET", "SPORE_BLOSSOM", "AZALEA"]
+  ember_pepper:
+    chance-percent: 14.0
+    biomes: ["DESERT", "BADLANDS", "NETHER_WASTES", "BASALT_DELTAS"]
+    source-entities: ["HUSK", "BLAZE", "MAGMA_CUBE", "WITHER_SKELETON"]
+  frostmint:
+    chance-percent: 10.0
+    biomes: ["SNOWY_PLAINS", "SNOWY_SLOPES", "FROZEN_PEAKS", "ICE_SPIKES", "SNOWY_TAIGA"]
+    source-blocks: ["SNOW", "SHORT_GRASS", "FERN"]
+  crystal_corn:
+    chance-percent: 5.0 # Rare nether drop
+    biomes: ["NETHER_WASTES", "SOUL_SAND_VALLEY", "CRIMSON_FOREST", "WARPED_FOREST"]
+    source-entities: ["PIGLIN", "ZOMBIFIED_PIGLIN", "WITHER_SKELETON", "PIGLIN_BRUTE"]
+
+# ==============================================================================
+#                             Gem Fusion Engine
+#  Every custom plant serves as a catalyst to fuse and enhance botanical gems.
+# ==============================================================================
+gem-fusion:
+  enabled: true
+  success-rate-percent: 100.0
+  recipes:
+    haste_gem:
+      result-name: "&6Amber Haste Gem"
+      crop-required: "golden_wheat"
+      crop-amount: 8
+      base-item: "EMERALD"
+      base-amount: 2
+      buff-grant: "HASTE"
+      buff-level: 2
+    vitality_gem:
+      result-name: "&eSolar Vitality Gem"
+      crop-required: "sunberry"
+      crop-amount: 8
+      base-item: "DIAMOND"
+      base-amount: 2
+      buff-grant: "REGENERATION"
+      buff-level: 2
+    luminous_gem:
+      result-name: "&aVerdant Luminous Gem"
+      crop-required: "glowmelon"
+      crop-amount: 6
+      base-item: "AMETHYST_SHARD"
+      base-amount: 4
+      buff-grant: "NIGHT_VISION"
+      buff-level: 1
+    volcanic_gem:
+      result-name: "&cIgneous Fire Gem"
+      crop-required: "ember_pepper"
+      crop-amount: 8
+      base-item: "BLAZE_ROD"
+      base-amount: 2
+      buff-grant: "FIRE_RESISTANCE"
+      buff-level: 1
+    glacial_gem:
+      result-name: "&bGlacial Swiftness Gem"
+      crop-required: "frostmint"
+      crop-amount: 8
+      base-item: "PRISMARINE_CRYSTALS"
+      base-amount: 4
+      buff-grant: "SPEED"
+      buff-level: 2
+    fortune_gem:
+      result-name: "&dCrystalline Greed Gem"
+      crop-required: "crystal_corn"
+      crop-amount: 4
+      base-item: "NETHERITE_SCRAP"
+      base-amount: 1
+      buff-grant: "CRYSTAL_BOOST"
+      buff-level: 1

@@ -1,0 +1,38 @@
+# ==============================================================================
+#                 NexoCustomPlantX - English Localization File
+# ==============================================================================
+
+prefix: "&8[&x&2&e&c&c&7&1Nexo&x&2&7&a&e&6&0Botany&8] &f"
+
+general:
+  no-permission: "&cYou do not have permission to execute this command."
+  player-only: "&cThis command can only be executed by in-game players."
+  plugin-reloaded: "&aPlugin configurations, GUIs, translations, and worlds have been successfully reloaded!"
+  unknown-subcommand: "&cUnknown subcommand. Type &e/botany &cfor available commands."
+
+buffs:
+  applied: "&aYou consumed &e{food}&a! Buff active for &e5 minutes&a: &b{effect}&a."
+  replaced: "&6Your previous food buff was replaced by &e{food}&6."
+  expired: "&7Your active food buff &e{food} &7has expired."
+  canceled-pvp: "&cYour food buff &e{food} &cwas instantly canceled due to entering combat/duel!"
+  active-status: "&aActive Buff: &e{food} &7| Remaining: &b{time}s"
+  none-active: "&7You do not have any active food buff right now. Eat a botanical dish!"
+
+seeds:
+  found: "&aYou discovered &e{seed} &awhile foraging in &b{biome}&a!"
+
+worlds:
+  teleported: "&aTeleporting to the realm &e{world}&a... Welcome!"
+  world-not-found: "&cThe world &e{world} &cdoes not exist or is currently unloaded."
+  world-created: "&aCustom botanical world &e{world} &acreated successfully with native vanilla trees & crops!"
+  teleport-denied-region: "&cWorldGuard prevents teleportation or farming in this location."
+
+gem-fusion:
+  success: "&aGem Fusion Successful! You forged a magnificent &e{gem}&a!"
+  missing-materials: "&cYou do not possess the required botanical crops or base gems to fuse this item."
+  inventory-full: "&cYour inventory is full! The fused gem was dropped on the ground."
+
+admin:
+  give-success: "&aGave &e{amount}x {item} &ato player &b{player}&a."
+  invalid-player: "&cPlayer &e{player} &cis not currently online."
+  invalid-crop: "&cInvalid crop or dish identifier. Available: &e{crops}"
